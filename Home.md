@@ -1,1 +1,1 @@
-Welcome to the DigiBP_Tilsiter wiki!
+https://digibp-tilsiter.herokuapp.com/
