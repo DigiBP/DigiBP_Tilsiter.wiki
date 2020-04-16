@@ -1,0 +1,1 @@
+© 2020 Team Tilsiter (Kai, Sonja, Lukas)
