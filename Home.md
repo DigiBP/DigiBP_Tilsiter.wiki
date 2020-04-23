@@ -1,4 +1,4 @@
-Welcome to the DigiBP_Tilsiter wiki!
+Welcome to the DigiBP_Tilsiter aka DigiBP.Kaluso.Booking wiki!
 
 * [1. Introduction](https://github.com/DigiBP/DigiBP_Tilsiter/wiki/1.-Introduction)
 * [2. Overview of current as is process](https://github.com/DigiBP/DigiBP_Tilsiter/wiki/2.-Overview-of-current-as-is-process)
